@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Alro';
+  src: url('/fonts/Alro.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'George';
+  src: url('/fonts/George.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Goga';
+  src: url('/fonts/Goga.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@layer base {
+  :root {
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+    --card: 240 6% 10%;
+    --card-foreground: 0 0% 98%;
+    --primary: 240 5% 26%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 5% 15.6%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 5% 15.6%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 240 5% 15.6%;
+    --accent-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 240 10% 4%;
+    --success: 161 94% 30%;
+    --success-foreground: 0 0% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5% 15.6%;
+    --input: 240 5% 15.6%;
+    --ring: 240 5% 26%;
+    --radius: 0rem;
+  }
+
+
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    font-family: 'Inter', sans-serif;
+  }
+}
+

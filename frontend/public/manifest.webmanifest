@@ -1,0 +1,10 @@
+{
+  "name": "ClaimFlow",
+  "short_name": "ClaimFlow",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "description": "AI-assisted auto insurance claim processing for independent adjusters"
+}
+
